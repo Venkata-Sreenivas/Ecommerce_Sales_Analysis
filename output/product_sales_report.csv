@@ -1,0 +1,501 @@
+product_name,category,Quantity_Sold,Revenue
+Smart Watch,Toys,158,7494676.28
+Cricket Bat,Electronics,130,6358541.8
+Coffee Maker,Electronics,126,6123860.82
+Jeans,Groceries,128,6058972.16
+Coffee Maker,Clothing,141,5984233.17
+Cricket Bat,Books,141,5676583.86
+Backpack,Toys,114,5599971.84
+Coffee Maker,Clothing,112,5552323.84
+Gaming Chair,Electronics,133,5524769.46
+Keyboard,Books,111,5511455.25
+Smartphone,Beauty,118,5467264.5
+Backpack,Electronics,124,5314033.64
+Mixer,Home & Kitchen,128,5193657.6
+Cricket Bat,Home & Kitchen,137,5180222.08
+Backpack,Toys,106,5178588.66
+Headphones,Clothing,111,5167485.12
+Notebook,Sports,139,5154564.8
+Coffee Maker,Sports,118,5113386.04
+Notebook,Home & Kitchen,111,5079880.59
+Mouse,Groceries,116,5033997.48
+Water Bottle,Clothing,122,4987906.56
+Cricket Bat,Groceries,115,4890967.25
+Headphones,Toys,110,4888071.1
+T-Shirt,Beauty,101,4882124.87
+Mouse,Groceries,102,4866716.82
+Bluetooth Speaker,Clothing,107,4812252.24
+Laptop,Groceries,104,4802917.6
+Water Bottle,Home & Kitchen,117,4764916.26
+Bluetooth Speaker,Books,97,4710075.56
+Jeans,Clothing,103,4707381.19
+Keyboard,Books,102,4700911.74
+Football,Beauty,102,4676537.82
+Mixer,Beauty,107,4661843.41
+Headphones,Sports,96,4650305.28
+Water Bottle,Books,100,4625570.0
+Jeans,Sports,107,4577943.64
+Keyboard,Sports,107,4551180.8
+Cricket Bat,Books,92,4526370.56
+Vacuum Cleaner,Home & Kitchen,129,4515492.78
+Gaming Chair,Beauty,119,4506544.28
+Jeans,Home & Kitchen,106,4498448.14
+Water Bottle,Groceries,105,4482486.75
+Smart Watch,Clothing,91,4476649.45
+Backpack,Clothing,104,4435751.84
+Gaming Chair,Beauty,89,4415014.99
+Smartphone,Clothing,96,4401423.36
+Monitor,Clothing,106,4383194.34
+T-Shirt,Books,89,4318562.13
+Smartphone,Electronics,100,4292315.0
+Smart Watch,Beauty,89,4289041.72
+Vacuum Cleaner,Clothing,114,4245246.0
+Cricket Bat,Books,91,4225092.69
+Notebook,Groceries,104,4222164.96
+Keyboard,Groceries,102,4206612.6
+Smartphone,Groceries,86,4198643.84
+Keyboard,Home & Kitchen,90,4195883.7
+Football,Sports,91,4185464.92
+Jeans,Clothing,98,4149933.48
+Headphones,Groceries,83,4147299.18
+Laptop,Sports,83,4145823.44
+Water Bottle,Groceries,82,4090439.62
+Water Bottle,Beauty,113,4073943.8
+Smartphone,Books,122,4070784.98
+Laptop,Sports,85,4053563.3
+Bluetooth Speaker,Sports,90,4053378.6
+Gaming Chair,Beauty,101,4051116.06
+Vacuum Cleaner,Clothing,85,4035845.9
+Laptop,Home & Kitchen,87,4014390.54
+Vacuum Cleaner,Toys,103,4009682.88
+Notebook,Toys,89,4009430.42
+Smartphone,Home & Kitchen,94,4004195.08
+Coffee Maker,Home & Kitchen,84,3996127.8
+Keyboard,Beauty,103,3975829.87
+Mouse,Electronics,95,3967903.0
+Cricket Bat,Clothing,95,3966923.55
+Smart Watch,Books,83,3957916.42
+Notebook,Clothing,104,3951311.52
+Backpack,Home & Kitchen,88,3943038.0
+Water Bottle,Electronics,89,3941247.52
+Vacuum Cleaner,Clothing,102,3934128.78
+Gaming Chair,Clothing,120,3913599.6
+Mixer,Beauty,91,3894753.59
+Football,Electronics,91,3889669.42
+Backpack,Books,80,3889168.8
+Monitor,Home & Kitchen,82,3887601.14
+Cricket Bat,Sports,78,3881508.54
+T-Shirt,Sports,98,3834061.84
+Mouse,Sports,77,3793066.97
+Smart Watch,Groceries,91,3725690.15
+Smartphone,Clothing,101,3704053.8
+Headphones,Electronics,136,3701297.12
+Football,Electronics,74,3690331.9
+Headphones,Toys,92,3682672.6
+Keyboard,Beauty,76,3679828.04
+Keyboard,Books,88,3674890.56
+Backpack,Groceries,75,3668535.0
+Mixer,Beauty,76,3658561.72
+Gaming Chair,Groceries,97,3650939.35
+Bluetooth Speaker,Sports,87,3637789.29
+Laptop,Beauty,110,3636908.0
+Backpack,Sports,91,3615970.54
+Cricket Bat,Electronics,107,3598811.25
+Mouse,Electronics,93,3579378.42
+Shoes,Sports,88,3549171.12
+Water Bottle,Groceries,94,3541270.46
+Mouse,Beauty,127,3541241.33
+Keyboard,Groceries,74,3512659.38
+Football,Toys,88,3502073.52
+Water Bottle,Groceries,90,3491330.4
+Shoes,Sports,118,3481912.14
+Football,Clothing,82,3480133.3
+Smartphone,Beauty,76,3478089.08
+Headphones,Electronics,102,3464482.02
+Bluetooth Speaker,Home & Kitchen,116,3451532.44
+Laptop,Toys,70,3424986.6
+Cricket Bat,Clothing,96,3415807.68
+T-Shirt,Beauty,107,3400003.11
+Shoes,Home & Kitchen,80,3399229.6
+Smart Watch,Clothing,91,3378020.1
+Headphones,Toys,84,3371638.2
+Vacuum Cleaner,Toys,82,3359423.56
+Vacuum Cleaner,Books,83,3357217.2
+Smart Watch,Home & Kitchen,96,3328560.96
+Laptop,Sports,99,3324099.24
+Jeans,Home & Kitchen,86,3291098.74
+Backpack,Clothing,75,3283438.5
+Smartphone,Books,98,3279139.78
+Smartphone,Electronics,77,3266590.25
+Water Bottle,Sports,94,3245710.02
+Laptop,Toys,77,3196702.74
+Smartphone,Toys,86,3194068.38
+Keyboard,Home & Kitchen,83,3171098.0
+Vacuum Cleaner,Groceries,126,3168486.72
+Laptop,Beauty,79,3138218.91
+Headphones,Groceries,70,3130302.7
+Coffee Maker,Clothing,84,3130021.44
+Smart Watch,Books,106,3111136.04
+Keyboard,Electronics,75,3108268.5
+Smart Watch,Beauty,72,3101973.12
+Mouse,Electronics,69,3087649.95
+Mouse,Beauty,103,3070241.51
+Notebook,Books,104,3070147.6
+Monitor,Sports,92,3060013.84
+Mouse,Toys,98,3054245.46
+Notebook,Home & Kitchen,131,3019510.7
+Bluetooth Speaker,Beauty,106,3018431.62
+Vacuum Cleaner,Clothing,116,2993920.56
+Bluetooth Speaker,Clothing,97,2970490.17
+Laptop,Sports,103,2967818.31
+Mouse,Toys,70,2962763.3
+Cricket Bat,Electronics,91,2960159.93
+Laptop,Toys,84,2953264.44
+Smartphone,Books,75,2945916.75
+Water Bottle,Books,87,2944862.13
+Bluetooth Speaker,Books,87,2944075.65
+Vacuum Cleaner,Beauty,103,2905168.56
+Bluetooth Speaker,Sports,85,2896223.7
+Jeans,Groceries,104,2891968.56
+Smart Watch,Toys,82,2873375.12
+Shoes,Beauty,126,2860016.04
+Cricket Bat,Clothing,60,2813964.6
+Backpack,Electronics,134,2770368.26
+Jeans,Toys,120,2765352.0
+Notebook,Groceries,91,2764840.26
+Laptop,Sports,94,2761911.76
+Laptop,Clothing,100,2748785.0
+Mouse,Groceries,96,2743645.44
+Monitor,Electronics,92,2711657.68
+Vacuum Cleaner,Clothing,83,2709466.11
+Smartphone,Books,80,2694105.6
+Backpack,Clothing,80,2688972.8
+Gaming Chair,Beauty,87,2664356.73
+Mixer,Electronics,83,2663432.65
+Backpack,Groceries,76,2654577.4
+Mixer,Electronics,103,2647726.24
+Vacuum Cleaner,Electronics,73,2645280.56
+Smart Watch,Beauty,92,2628929.44
+Backpack,Toys,115,2613370.4
+Shoes,Beauty,90,2598912.9
+Jeans,Sports,99,2596606.65
+Gaming Chair,Beauty,96,2595350.4
+Notebook,Books,101,2594120.36
+Laptop,Clothing,100,2593410.0
+Water Bottle,Beauty,65,2591620.85
+T-Shirt,Beauty,87,2589476.7
+Shoes,Groceries,66,2585750.64
+Coffee Maker,Beauty,84,2571781.8
+Laptop,Electronics,84,2564572.92
+Mixer,Books,104,2549132.56
+Backpack,Clothing,108,2548843.2
+T-Shirt,Toys,122,2541281.96
+Monitor,Sports,76,2526857.88
+Cricket Bat,Home & Kitchen,95,2516701.05
+Keyboard,Sports,68,2502261.96
+Laptop,Clothing,86,2494480.74
+Gaming Chair,Home & Kitchen,75,2474122.5
+Jeans,Electronics,83,2468383.48
+Laptop,Toys,78,2458977.3
+Notebook,Books,129,2454532.02
+Bluetooth Speaker,Clothing,88,2451376.4
+Football,Toys,75,2448188.25
+Bluetooth Speaker,Home & Kitchen,70,2430901.9
+Mixer,Home & Kitchen,91,2418992.94
+T-Shirt,Sports,84,2409421.56
+Coffee Maker,Groceries,116,2392071.96
+Cricket Bat,Sports,71,2388281.67
+Keyboard,Clothing,87,2387153.85
+Smartphone,Toys,75,2376372.0
+Cricket Bat,Toys,68,2370460.28
+Shoes,Clothing,73,2353729.51
+Gaming Chair,Toys,89,2349561.73
+Football,Books,108,2334609.0
+Mouse,Home & Kitchen,73,2331660.15
+Bluetooth Speaker,Electronics,98,2330196.96
+Shoes,Sports,97,2327758.47
+Water Bottle,Sports,90,2322963.0
+Backpack,Beauty,59,2320894.21
+Mixer,Home & Kitchen,104,2316032.16
+Backpack,Home & Kitchen,94,2312118.0
+Coffee Maker,Electronics,86,2295771.72
+Gaming Chair,Groceries,99,2292499.44
+Notebook,Home & Kitchen,99,2287730.61
+Notebook,Home & Kitchen,92,2272559.16
+Jeans,Home & Kitchen,93,2270620.11
+Coffee Maker,Electronics,83,2268152.62
+Headphones,Toys,113,2266999.22
+Monitor,Clothing,88,2254873.28
+Headphones,Toys,102,2248658.34
+Smart Watch,Beauty,69,2243367.33
+Mouse,Toys,79,2231285.48
+Monitor,Clothing,73,2229097.34
+Keyboard,Electronics,90,2219188.5
+Notebook,Sports,80,2212964.8
+Keyboard,Electronics,102,2209919.76
+Gaming Chair,Beauty,108,2196689.76
+Shoes,Groceries,84,2190973.68
+Mixer,Groceries,78,2184407.94
+Smart Watch,Sports,85,2181445.95
+Jeans,Groceries,104,2181175.36
+Headphones,Groceries,121,2176217.67
+Mouse,Books,77,2170486.78
+Laptop,Electronics,69,2162577.3
+Smartphone,Clothing,96,2158496.64
+Laptop,Groceries,73,2139475.97
+Gaming Chair,Books,53,2129009.47
+Smartphone,Clothing,57,2121375.84
+Keyboard,Sports,56,2119849.2
+Headphones,Groceries,92,2112079.88
+Vacuum Cleaner,Groceries,85,2110570.4
+T-Shirt,Books,93,2084085.36
+Smart Watch,Sports,77,2073108.73
+Cricket Bat,Sports,80,2070304.0
+Smartphone,Clothing,103,2065893.66
+Backpack,Clothing,63,2059824.69
+Shoes,Sports,83,2053787.69
+Monitor,Beauty,87,2046247.83
+Football,Sports,141,2045674.53
+Headphones,Groceries,99,2043203.58
+Water Bottle,Electronics,97,2033052.1
+Headphones,Sports,99,2030959.26
+Smartphone,Books,101,2030029.3
+Notebook,Sports,63,2029342.14
+Smart Watch,Books,67,2022316.61
+Coffee Maker,Groceries,87,2015750.85
+Gaming Chair,Toys,74,2004598.58
+Smart Watch,Toys,102,1992503.7
+Bluetooth Speaker,Electronics,74,1991312.62
+Football,Clothing,83,1977038.42
+Bluetooth Speaker,Home & Kitchen,92,1973216.0
+Gaming Chair,Books,62,1962636.04
+Bluetooth Speaker,Home & Kitchen,73,1962529.81
+Mouse,Clothing,124,1962213.2
+T-Shirt,Clothing,86,1944800.56
+Cricket Bat,Home & Kitchen,71,1931124.74
+Notebook,Beauty,69,1930484.76
+Smartphone,Sports,92,1929332.92
+Smart Watch,Clothing,82,1926630.18
+Notebook,Sports,92,1920743.8
+Gaming Chair,Electronics,97,1913434.61
+Laptop,Beauty,78,1910510.94
+Backpack,Sports,87,1879886.43
+Keyboard,Groceries,75,1856789.25
+Mixer,Home & Kitchen,72,1855051.2
+Water Bottle,Beauty,101,1811868.29
+T-Shirt,Beauty,79,1799092.28
+Laptop,Electronics,87,1797139.86
+Smart Watch,Groceries,77,1791140.12
+Laptop,Clothing,95,1790070.75
+Water Bottle,Home & Kitchen,70,1779198.4
+Jeans,Beauty,58,1771584.48
+Mixer,Sports,91,1758353.87
+Smart Watch,Toys,93,1755829.77
+Water Bottle,Books,104,1750021.52
+Bluetooth Speaker,Beauty,80,1714222.4
+Gaming Chair,Electronics,57,1707949.14
+Cricket Bat,Electronics,96,1705805.76
+Keyboard,Electronics,83,1703844.75
+Smart Watch,Toys,62,1703467.36
+Smartphone,Home & Kitchen,82,1703112.12
+Mixer,Electronics,88,1695455.52
+Mixer,Sports,90,1673789.4
+Water Bottle,Toys,55,1665775.65
+Bluetooth Speaker,Home & Kitchen,114,1661835.0
+Bluetooth Speaker,Books,102,1657303.14
+Cricket Bat,Books,98,1651921.32
+Gaming Chair,Books,86,1649752.62
+Bluetooth Speaker,Books,108,1642874.4
+Football,Beauty,85,1627247.65
+Bluetooth Speaker,Electronics,89,1623616.32
+Monitor,Clothing,93,1617494.13
+Coffee Maker,Home & Kitchen,69,1616743.83
+Bluetooth Speaker,Clothing,74,1598293.44
+Bluetooth Speaker,Beauty,84,1567004.04
+Headphones,Home & Kitchen,80,1557011.2
+Gaming Chair,Clothing,92,1553911.28
+Water Bottle,Groceries,85,1536012.9
+Gaming Chair,Home & Kitchen,101,1535198.99
+Vacuum Cleaner,Books,88,1534525.52
+Shoes,Beauty,89,1520676.25
+Cricket Bat,Electronics,95,1509435.05
+Mouse,Electronics,67,1497021.87
+Coffee Maker,Books,89,1495111.89
+Vacuum Cleaner,Clothing,77,1494504.55
+Notebook,Groceries,63,1494053.82
+Headphones,Clothing,112,1490321.28
+Bluetooth Speaker,Clothing,96,1472982.72
+Vacuum Cleaner,Clothing,80,1471490.4
+Laptop,Sports,109,1471198.07
+Mixer,Books,95,1470261.8
+Laptop,Home & Kitchen,85,1459314.0
+Mixer,Electronics,105,1454330.85
+T-Shirt,Home & Kitchen,88,1447425.76
+Shoes,Beauty,100,1445012.0
+Smartphone,Electronics,119,1438783.78
+T-Shirt,Groceries,52,1437312.76
+T-Shirt,Electronics,76,1423901.04
+Mixer,Clothing,95,1408278.1
+Bluetooth Speaker,Electronics,81,1405364.58
+Shoes,Home & Kitchen,73,1400648.08
+Football,Toys,91,1394755.18
+Cricket Bat,Clothing,59,1394213.07
+Smartphone,Home & Kitchen,59,1388630.49
+Gaming Chair,Books,41,1385658.55
+Headphones,Books,96,1376813.76
+Coffee Maker,Books,125,1369162.5
+T-Shirt,Beauty,79,1366555.43
+Backpack,Electronics,94,1363555.54
+Mixer,Beauty,88,1363109.44
+Coffee Maker,Toys,89,1361602.99
+Smart Watch,Home & Kitchen,97,1354220.88
+Smartphone,Beauty,74,1344938.16
+Notebook,Clothing,103,1332733.48
+Water Bottle,Home & Kitchen,110,1317995.8
+Cricket Bat,Electronics,68,1269839.48
+Cricket Bat,Electronics,96,1259138.88
+Headphones,Books,83,1257192.7
+Backpack,Toys,82,1223082.48
+Mixer,Beauty,67,1207011.03
+Bluetooth Speaker,Toys,98,1206199.68
+Mixer,Sports,95,1204714.95
+Monitor,Sports,63,1199866.5
+Shoes,Sports,110,1177289.3
+T-Shirt,Beauty,58,1159131.16
+Smartphone,Toys,69,1145197.14
+Mixer,Toys,65,1143137.45
+Football,Beauty,97,1137754.71
+Bluetooth Speaker,Home & Kitchen,100,1135616.0
+Mouse,Sports,71,1131742.84
+Mixer,Groceries,74,1109244.46
+Backpack,Home & Kitchen,64,1104612.48
+Mixer,Books,120,1090424.4
+Jeans,Books,99,1087226.91
+Smartphone,Sports,105,1082099.55
+Smartphone,Groceries,94,1077883.9
+Smart Watch,Home & Kitchen,77,1067177.65
+Smartphone,Beauty,92,1058027.6
+Keyboard,Groceries,70,1047898.6
+Vacuum Cleaner,Clothing,123,1034639.1
+Monitor,Toys,90,1030533.3
+Notebook,Sports,60,1011710.4
+Smart Watch,Groceries,111,986445.9
+T-Shirt,Beauty,74,978895.68
+Shoes,Groceries,71,976049.07
+Monitor,Beauty,74,964932.62
+Mixer,Groceries,88,961583.92
+Smart Watch,Clothing,103,938220.82
+Vacuum Cleaner,Clothing,54,926299.26
+Vacuum Cleaner,Sports,86,916944.04
+Keyboard,Sports,86,913642.5
+Laptop,Books,100,911701.0
+Cricket Bat,Groceries,86,903516.86
+Backpack,Home & Kitchen,97,902680.06
+Notebook,Toys,72,899777.52
+Gaming Chair,Sports,80,884511.2
+Backpack,Beauty,70,884204.3
+Cricket Bat,Beauty,117,881796.24
+Football,Electronics,85,849749.25
+Coffee Maker,Books,72,836863.2
+Coffee Maker,Toys,87,835731.57
+Cricket Bat,Books,93,828513.75
+Backpack,Beauty,107,825381.95
+Bluetooth Speaker,Beauty,63,823110.12
+Shoes,Electronics,82,821368.58
+Backpack,Books,74,815735.3
+Gaming Chair,Electronics,100,813328.0
+Football,Toys,78,812618.82
+T-Shirt,Groceries,106,810401.8
+Cricket Bat,Sports,61,800273.64
+Monitor,Toys,89,797870.76
+Football,Clothing,83,794384.7
+Backpack,Groceries,68,790041.68
+Jeans,Groceries,88,777139.44
+Laptop,Books,71,774722.18
+Backpack,Home & Kitchen,72,768515.04
+Smartphone,Sports,120,760590.0
+Keyboard,Electronics,69,751361.01
+Jeans,Electronics,113,741754.6
+Mouse,Sports,71,740304.22
+Gaming Chair,Books,96,735432.96
+Mixer,Electronics,80,733867.2
+Gaming Chair,Books,69,721986.33
+Jeans,Beauty,72,721668.96
+Gaming Chair,Groceries,84,720144.6
+Bluetooth Speaker,Groceries,52,713614.2
+Bluetooth Speaker,Sports,92,700577.24
+Bluetooth Speaker,Beauty,95,695518.75
+Notebook,Books,93,693624.69
+Water Bottle,Books,87,687122.52
+Bluetooth Speaker,Home & Kitchen,56,675940.16
+Smart Watch,Beauty,65,668164.25
+Smartphone,Sports,74,666554.26
+Smartphone,Beauty,99,666114.57
+Headphones,Sports,124,657496.36
+Mouse,Electronics,98,649149.06
+Notebook,Home & Kitchen,99,635936.4
+Bluetooth Speaker,Sports,92,633362.04
+Football,Home & Kitchen,74,628259.26
+Bluetooth Speaker,Sports,69,627184.47
+Keyboard,Toys,95,625516.1
+Backpack,Toys,60,606612.0
+Jeans,Clothing,43,599727.02
+Gaming Chair,Electronics,104,589807.92
+Shoes,Books,109,576851.98
+Football,Home & Kitchen,110,563370.5
+Cricket Bat,Electronics,85,561134.3
+Bluetooth Speaker,Electronics,74,553759.76
+Gaming Chair,Books,82,546869.48
+Shoes,Electronics,96,530813.76
+T-Shirt,Electronics,97,523507.06
+Smartphone,Books,101,510586.31
+Jeans,Sports,110,492108.1
+Vacuum Cleaner,Groceries,73,485266.77
+Vacuum Cleaner,Electronics,77,451022.11
+Cricket Bat,Clothing,80,433045.6
+Cricket Bat,Beauty,72,430967.52
+Vacuum Cleaner,Sports,85,430893.9
+Water Bottle,Groceries,107,423160.39
+Smartphone,Clothing,59,421495.41
+Cricket Bat,Clothing,65,420220.45
+Mouse,Sports,106,417917.72
+Mixer,Sports,95,415248.8
+Shoes,Groceries,71,413207.22
+Gaming Chair,Groceries,91,411585.72
+T-Shirt,Books,97,378549.29
+Headphones,Toys,61,372406.22
+Keyboard,Sports,106,370704.26
+Cricket Bat,Sports,55,368965.3
+Mouse,Home & Kitchen,92,364075.28
+Notebook,Toys,69,359318.88
+Cricket Bat,Clothing,85,351231.05
+Headphones,Electronics,78,323988.6
+Monitor,Clothing,108,310422.24
+Mouse,Electronics,116,303083.64
+Mixer,Home & Kitchen,71,276911.36
+Water Bottle,Beauty,94,276048.86
+Smart Watch,Groceries,120,267153.6
+Gaming Chair,Electronics,97,232784.48
+Backpack,Electronics,101,210337.55
+Gaming Chair,Home & Kitchen,87,207877.8
+T-Shirt,Groceries,84,206746.68
+Smartphone,Toys,87,202910.1
+Smart Watch,Home & Kitchen,111,166852.98
+T-Shirt,Books,85,151368.85
+Vacuum Cleaner,Books,57,146492.28
+Mouse,Sports,76,138547.24
+Notebook,Clothing,74,130587.06
+Smartphone,Sports,104,125955.44
+Water Bottle,Home & Kitchen,91,125416.2
+Coffee Maker,Beauty,135,120995.1
+Bluetooth Speaker,Electronics,88,112790.48
+Bluetooth Speaker,Home & Kitchen,85,92474.05
+Vacuum Cleaner,Groceries,69,80427.09
+Water Bottle,Sports,66,78225.18
+Coffee Maker,Books,101,74387.51
+Coffee Maker,Toys,107,72936.55
+Jeans,Books,91,49271.95
+Backpack,Toys,71,43932.67
+Bluetooth Speaker,Home & Kitchen,72,43863.12
+Smart Watch,Groceries,75,29860.5
+Vacuum Cleaner,Sports,75,17219.25
